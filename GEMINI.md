@@ -13,6 +13,10 @@
 - **サブツール群 (独立リポジトリ)**:
   - `ipa-keyboard/` (`ipa-editor.git`): 国際音声字母入力エディタ (Vanilla HTML/JS, GitHub Pages)
   - `phonological-rule-editor/` (`phonological-rule-editor.git`): 音韻規則・音変化エディタ (KaTeX / SVG, GitHub Pages)
+  - `syntax-tree-editor/` (`syntax-tree-editor.git`): 構文木エディタ (Canvas / SVG, GitHub Pages)
+  - `linguistics-suite-portal/` (`linguistics-tools-portal.git`): 言語学Webツール群統合ポータル
+  - `linguistics-terms-dictionary/` (`linguistics-terms-dictionary.git`): 言語学用語辞典 Webアプリ
+  - `praat-scripts-ja/` (`praat-scripts-ja.git`): Praat スクリプト日本語解説・ツール集
   - `cinii-enhancer/` (`cinii-enhancer.git`): CiNii Research 文献引用・書誌支援拡張機能
   - `jstage-enhancer/` (`jstage-enhancer.git`): J-STAGE 論文PDF自動リネーム・書誌支援拡張機能
   - 今後 `apps/` やルート配下に追加される新規ツール

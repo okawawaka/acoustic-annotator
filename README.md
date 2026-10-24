@@ -91,14 +91,17 @@
 ```text
 音響分析ソフト/
 ├── apps/
-│   └── annotator/             # 【メイン】Praat TextGrid 音声アノテーションソフト
-│       ├── frontend/          # Next.js (TypeScript + Tailwind CSS, スイススタイル)
-│       └── backend/           # FastAPI (Python 3.12 + Parselmouth, ローカル開発用)
-├── ipa-keyboard/              # 【Webツール】IPA 国際音声記号キーボード
-├── phonological-rule-editor/  # 【Webツール】音韻規則・音変化エディタ（KaTeX / SVG）
-├── syntax-tree-editor/        # 【Webツール】統語論・言語学 構文木エディタ
-├── LICENSE                    # GNU General Public License v3.0
-└── README.md                  # 本ドキュメント
+│   └── annotator/                 # 【メイン】Praat TextGrid 音声アノテーションソフト (Next.js + FastAPI)
+├── linguistics-suite-portal/      # 【ポータル】言語学ツール群 統合ポータル
+├── ipa-keyboard/                  # 【Webツール】IPA 国際音声記号キーボード
+├── phonological-rule-editor/      # 【Webツール】音韻規則・音変化エディタ（KaTeX / SVG）
+├── syntax-tree-editor/            # 【Webツール】統語論・言語学 構文木エディタ
+├── linguistics-terms-dictionary/  # 【Webツール】言語学用語辞典
+├── praat-scripts-ja/              # 【スクリプト】Praat スクリプト日本語解説・ツール集
+├── cinii-enhancer/                # 【拡張機能】CiNii Research 文献引用・書誌支援
+├── jstage-enhancer/               # 【拡張機能】J-STAGE 論文PDF自動リネーム・書誌支援
+├── LICENSE                        # GNU General Public License v3.0
+└── README.md                      # 本ドキュメント
 ```
 
 ---
